@@ -1,8 +1,11 @@
+// index.ts
+// ========================================
+// ENTRADA: Vincula `App` con el registro nativo de Expo
+// CONTEXTO: Permite ejecutar en Expo Go o compilaciones nativas sin cambios
+// ========================================
 import { registerRootComponent } from 'expo';
 
 import App from './App';
 
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
+// `registerRootComponent` trabaja sobre AppRegistry y maneja el bootstrap multiplataforma.
 registerRootComponent(App);
